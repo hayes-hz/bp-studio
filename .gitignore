@@ -1,0 +1,29 @@
+# ===== 依赖与构建产物 =====
+node_modules/
+dist/
+*.zip
+*.tmp
+
+# ===== 本地数据（含账号、授权、房间，绝不入库）=====
+server/data/*
+!server/data/.gitkeep
+
+# ===== 凭据与环境 =====
+.env
+.env.*
+!.env.example
+*.pem
+!server/license-pub.pem
+license-private.txt
+
+# ===== 日志与系统文件 =====
+*.log
+debug.log
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 临时验证目录 =====
+_verify/
+__pycache__/
+*.pyc

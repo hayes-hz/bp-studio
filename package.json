@@ -1,0 +1,28 @@
+{
+  "name": "bp-studio",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "BP Studio · 王者荣耀赛事 BP 画面导播系统（零依赖单机部署，含授权码体系）",
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "test": "node tools/template_check.mjs && node tools/license_test.mjs && node tools/roster_test.mjs && node tools/api_test.mjs",
+    "test:template": "node tools/template_check.mjs",
+    "test:license": "node tools/license_test.mjs",
+    "test:api": "node tools/api_test.mjs",
+    "keygen": "node tools/license_keygen.mjs",
+    "release": "node tools/release.mjs"
+  },
+  "keywords": [
+    "esports",
+    "obs",
+    "ban-pick",
+    "websocket",
+    "director"
+  ]
+}
