@@ -1,0 +1,47 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Node ${{ matrix.node }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node: ['18', '20', '22']
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+
+      - name: 语法检查（全部 JS / MJS）
+        run: |
+          set -e
+          fail=0
+          while IFS= read -r f; do
+            node --check "$f" || fail=1
+          done < <(git ls-files '*.js' '*.mjs')
+          exit $fail
+
+      - name: 模板编译自检
+        run: node tools/template_check.mjs
+
+      - name: 授权码自测
+        run: node tools/license_test.mjs
+
+      - name: 选手名单解析自测
+        run: node tools/roster_test.mjs
+
+      - name: 接口验收
+        run: node tools/api_test.mjs
