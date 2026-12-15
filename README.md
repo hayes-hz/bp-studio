@@ -4,7 +4,7 @@
 导播在浏览器里点禁选，直播画面通过 WebSocket 实时同步，OBS 贴一条浏览器源就能上播；
 上层的赛事中心负责战队、赛程、积分榜与比分回写。
 
-[![CI](https://github.com/huerz/bp-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/huerz/bp-studio/actions/workflows/ci.yml)
+[![CI](https://github.com/hayes-hz/bp-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/hayes-hz/bp-studio/actions/workflows/ci.yml)
 [![Node](https://img.shields.io/badge/node-%3E%3D18-3c873a)](https://nodejs.org)
 [![依赖](https://img.shields.io/badge/dependencies-0-brightgreen)](#技术栈)
 
@@ -249,7 +249,7 @@ CI 在 Node 18 / 20 / 22 三个版本上跑同一套。
 ## 联系与采购
 
 授权码、定制开发（专属画面包装、赛事系统对接、赛后数据场景）与现场保障，
-请通过仓库作者 GitHub [@huerz](https://github.com/huerz) 联系。
+请通过仓库作者 GitHub [@hayes-hz](https://github.com/hayes-hz) 联系。
 
 ---
 
